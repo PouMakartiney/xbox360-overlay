@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Xbox 360 Controller Overlay
+GenericName=Controller Overlay
+Comment=Transparent always-on-top Xbox 360 controller overlay driven by live gamepad input
+Exec=/home/UpTurnedAxe7665/Desktop/xbox360_overlay/target/release/xbox360_overlay
+Icon=input-gaming
+Terminal=false
+Categories=Game;
+Keywords=xbox;360;controller;gamepad;overlay;gilrs;
+StartupNotify=false
+SingleMainWindow=true
